@@ -1,0 +1,4 @@
+collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
+2026-12-04T07:36:46Z,1796369806,bg,Kumasylum,1,0,0,1,0
+2026-12-04T07:36:46Z,1796369806,dungeon,Sinestral Manor,1,0,0,1,0
+2026-12-04T07:36:46Z,1796369806,dungeon,Saravash's Ascent,1,0,0,1,0
