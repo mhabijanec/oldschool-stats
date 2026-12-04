@@ -72,3 +72,7 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-04T23:01:11Z,1796425271,dungeon,Ravenous Gorge (3-Person),1,1,0,0,0
 2026-12-04T23:01:11Z,1796425271,dungeon,Bathysmal Rise,1,1,0,0,0
 2026-12-04T23:01:11Z,1796425271,dungeon,Shattered Fleet (Dakuryon’s Rise),1,1,0,0,0
+2026-12-04T23:22:38Z,1796426558,dungeon,Vault of Kaprima,1,1,0,0,0
+2026-12-04T23:22:38Z,1796426558,dungeon,Ravenous Gorge (3-Person),1,1,0,0,0
+2026-12-04T23:22:38Z,1796426558,dungeon,Bathysmal Rise,1,1,0,0,0
+2026-12-04T23:22:38Z,1796426558,dungeon,Shattered Fleet (Dakuryon’s Rise),1,1,0,0,0
