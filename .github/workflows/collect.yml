@@ -1,0 +1,40 @@
+name: Collect Activity
+
+on: 
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: osto-collector
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+
+      - name: Collect sample
+        run: python collect_csv.py
+
+      - name: Commit and push CSV updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add samples.csv queues.csv
+          if ! git diff --staged --quiet; then
+            git pull --rebase
+            git commit -m "chore: append OSTO sample"
+            git push
+          fi
