@@ -142,3 +142,7 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-05T13:01:02Z,1796475662,dungeon,Akerons Inferno,1,0,1,0,0
 2026-12-05T13:01:02Z,1796475662,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,1,0,0
 2026-12-05T13:01:02Z,1796475662,dungeon,Channelworks (Dakuryon’s Rise),1,0,1,0,0
+2026-12-05T13:42:42Z,1796478162,bg,Wintera Snowfield,2,0,0,2,0
+2026-12-05T13:42:42Z,1796478162,dungeon,Bastion of Lok,1,0,0,1,0
+2026-12-05T13:42:42Z,1796478162,dungeon,Ravenous Gorge (3-Person),1,0,0,1,0
+2026-12-05T13:42:42Z,1796478162,dungeon,Channelworks (Dakuryon’s Rise),1,0,0,1,0
