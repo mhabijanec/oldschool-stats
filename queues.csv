@@ -88,3 +88,8 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-05T01:01:11Z,1796432471,dungeon,Akerons Inferno,2,0,2,0,0
 2026-12-05T01:01:11Z,1796432471,dungeon,Shattered Fleet (Dakuryon’s Rise),2,0,2,0,0
 2026-12-05T01:01:11Z,1796432471,dungeon,Channelworks (Dakuryon’s Rise),1,0,1,0,0
+2026-12-05T02:01:10Z,1796436070,dungeon,Vault of Kaprima,1,0,0,1,0
+2026-12-05T02:01:10Z,1796436070,dungeon,Ravenous Gorge (3-Person),3,0,0,3,0
+2026-12-05T02:01:10Z,1796436070,dungeon,Bathysmal Rise,2,0,0,2,0
+2026-12-05T02:01:10Z,1796436070,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,0,1,0
+2026-12-05T02:01:10Z,1796436070,dungeon,Channelworks (Dakuryon’s Rise),2,0,0,2,0
