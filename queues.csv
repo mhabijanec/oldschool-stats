@@ -177,3 +177,5 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-05T17:01:08Z,1796490068,dungeon,Macellarius Catacombs,1,0,1,0,0
 2026-12-05T17:01:08Z,1796490068,dungeon,Shattered Fleet (Dakuryon’s Rise),2,0,1,1,0
 2026-12-05T17:01:08Z,1796490068,dungeon,Channelworks (Dakuryon’s Rise),2,0,1,1,0
+2026-12-05T18:01:03Z,1796493663,bg,Wintera Snowfield,1,0,0,1,0
+2026-12-05T18:01:03Z,1796493663,dungeon,Saravash's Ascent,1,0,0,1,0
