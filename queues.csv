@@ -133,3 +133,12 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-05T12:01:07Z,1796472067,dungeon,Bathysmal Rise,1,0,0,1,0
 2026-12-05T12:01:07Z,1796472067,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,0,1,0
 2026-12-05T12:01:07Z,1796472067,dungeon,Channelworks (Dakuryon’s Rise),1,0,0,1,0
+2026-12-05T13:01:02Z,1796475662,bg,Champions' Skyring (Solo),1,0,0,1,0
+2026-12-05T13:01:02Z,1796475662,bg,Wintera Snowfield,1,0,0,1,0
+2026-12-05T13:01:02Z,1796475662,dungeon,Vault of Kaprima,1,0,1,0,0
+2026-12-05T13:01:02Z,1796475662,dungeon,Ravenous Gorge (3-Person),1,0,1,0,0
+2026-12-05T13:01:02Z,1796475662,dungeon,Sky Cruiser Endeavor,1,0,1,0,0
+2026-12-05T13:01:02Z,1796475662,dungeon,Bathysmal Rise,1,0,1,0,0
+2026-12-05T13:01:02Z,1796475662,dungeon,Akerons Inferno,1,0,1,0,0
+2026-12-05T13:01:02Z,1796475662,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,1,0,0
+2026-12-05T13:01:02Z,1796475662,dungeon,Channelworks (Dakuryon’s Rise),1,0,1,0,0
