@@ -167,3 +167,13 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-05T16:01:02Z,1796486462,dungeon,Akerons Inferno,1,0,0,1,0
 2026-12-05T16:01:02Z,1796486462,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,0,1,0
 2026-12-05T16:01:02Z,1796486462,dungeon,Channelworks (Dakuryon’s Rise),1,0,0,1,0
+2026-12-05T17:01:08Z,1796490068,bg,Wintera Snowfield,1,0,0,1,0
+2026-12-05T17:01:08Z,1796490068,dungeon,Blast from the Past,1,0,1,0,0
+2026-12-05T17:01:08Z,1796490068,dungeon,Sinestral Manor,1,0,0,1,0
+2026-12-05T17:01:08Z,1796490068,dungeon,Ravenous Gorge (3-Person),2,0,1,1,0
+2026-12-05T17:01:08Z,1796490068,dungeon,Bathysmal Rise,2,0,1,1,0
+2026-12-05T17:01:08Z,1796490068,dungeon,Akerons Inferno,1,0,1,0,0
+2026-12-05T17:01:08Z,1796490068,dungeon,Sabex Armory,1,0,1,0,0
+2026-12-05T17:01:08Z,1796490068,dungeon,Macellarius Catacombs,1,0,1,0,0
+2026-12-05T17:01:08Z,1796490068,dungeon,Shattered Fleet (Dakuryon’s Rise),2,0,1,1,0
+2026-12-05T17:01:08Z,1796490068,dungeon,Channelworks (Dakuryon’s Rise),2,0,1,1,0
