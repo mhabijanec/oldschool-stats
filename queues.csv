@@ -199,3 +199,7 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-06T03:01:10Z,1796526070,dungeon,Macellarius Catacombs,2,1,0,1,0
 2026-12-06T04:01:04Z,1796529664,dungeon,Ravenous Gorge (3-Person),1,0,0,1,0
 2026-12-06T04:01:04Z,1796529664,dungeon,Channelworks (Dakuryon’s Rise),1,0,0,1,0
+2026-12-06T13:01:09Z,1796562069,dungeon,Ravenous Gorge (3-Person),2,0,0,2,0
+2026-12-06T13:01:09Z,1796562069,dungeon,Bathysmal Rise,2,0,0,2,0
+2026-12-06T13:01:09Z,1796562069,dungeon,Shattered Fleet (Dakuryon’s Rise),2,0,0,2,0
+2026-12-06T13:01:09Z,1796562069,dungeon,Channelworks (Dakuryon’s Rise),2,0,0,2,0
