@@ -197,3 +197,5 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-05T22:01:04Z,1796508064,dungeon,Blast from the Past,1,0,1,0,0
 2026-12-06T02:41:26Z,1796524886,dungeon,Macellarius Catacombs,2,1,0,1,0
 2026-12-06T03:01:10Z,1796526070,dungeon,Macellarius Catacombs,2,1,0,1,0
+2026-12-06T04:01:04Z,1796529664,dungeon,Ravenous Gorge (3-Person),1,0,0,1,0
+2026-12-06T04:01:04Z,1796529664,dungeon,Channelworks (Dakuryon’s Rise),1,0,0,1,0
