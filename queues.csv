@@ -252,3 +252,7 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-07T23:01:11Z,1796684471,dungeon,Wonderholme (10-Person),1,0,0,1,0
 2026-12-07T23:01:11Z,1796684471,dungeon,Shattered Fleet,1,0,0,1,0
 2026-12-07T23:01:11Z,1796684471,dungeon,Channelworks,1,0,0,1,0
+2026-12-07T23:23:23Z,1796685803,dungeon,Ravenous Gorge (3-Person),2,2,0,0,0
+2026-12-07T23:23:23Z,1796685803,dungeon,Bathysmal Rise,1,1,0,0,0
+2026-12-07T23:23:23Z,1796685803,dungeon,Shattered Fleet (Dakuryon’s Rise),1,1,0,0,0
+2026-12-07T23:23:23Z,1796685803,dungeon,Channelworks (Dakuryon’s Rise),1,1,0,0,0
