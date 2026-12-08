@@ -261,3 +261,17 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-08T01:01:08Z,1796691668,dungeon,Bathysmal Rise,1,1,0,0,0
 2026-12-08T01:01:08Z,1796691668,dungeon,Shattered Fleet (Dakuryon’s Rise),1,1,0,0,0
 2026-12-08T01:01:08Z,1796691668,dungeon,Channelworks (Dakuryon’s Rise),1,1,0,0,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Vault of Kaprima,1,0,0,1,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Bathysmal Rise (Hard),1,0,0,1,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Ravenous Gorge (3-Person),1,0,0,1,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Timescape (Hard),1,0,0,1,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Akerons Inferno Hard,1,0,0,1,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Sky Cruiser Endeavor,1,0,0,1,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Bathysmal Rise,1,0,0,1,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Timescape,1,0,0,1,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Akerons Inferno,1,0,0,1,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Sabex Armory,1,0,0,1,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Macellarius Catacombs,1,0,0,1,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Sky Cruiser Endeavor (Hard),1,0,0,1,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,0,1,0
+2026-12-08T08:01:08Z,1796716868,dungeon,Channelworks (Dakuryon’s Rise),1,0,0,1,0
