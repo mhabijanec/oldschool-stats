@@ -307,3 +307,8 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-09T02:01:08Z,1796781668,dungeon,Ravenous Gorge (3-Person),1,0,0,1,0
 2026-12-09T02:01:08Z,1796781668,dungeon,Channelworks (Dakuryon’s Rise),1,0,0,1,0
 2026-12-09T04:01:09Z,1796788869,bg,Wintera Snowfield,2,0,0,2,0
+2026-12-09T05:04:49Z,1796792689,bg,Wintera Snowfield,9,0,0,9,0
+2026-12-09T05:04:49Z,1796792689,dungeon,Ravenous Gorge (3-Person),1,0,1,0,0
+2026-12-09T05:04:49Z,1796792689,dungeon,Bathysmal Rise,1,0,1,0,0
+2026-12-09T05:04:49Z,1796792689,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,1,0,0
+2026-12-09T05:04:49Z,1796792689,dungeon,Channelworks (Dakuryon’s Rise),1,0,1,0,0
