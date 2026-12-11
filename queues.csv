@@ -394,3 +394,7 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-11T11:01:13Z,1796986873,dungeon,Necromancer Tomb,1,0,1,0,0
 2026-12-11T12:01:15Z,1796990475,dungeon,Cultists' Refuge,1,0,1,0,0
 2026-12-11T12:01:15Z,1796990475,dungeon,Necromancer Tomb,1,0,1,0,0
+2026-12-11T20:01:05Z,1797019265,bg,Kumasylum,1,0,0,1,0
+2026-12-11T20:01:05Z,1797019265,bg,Wintera Snowfield,1,0,0,1,0
+2026-12-11T20:01:05Z,1797019265,dungeon,Saravash's Ascent,1,0,0,1,0
+2026-12-11T20:01:05Z,1797019265,dungeon,Cultists' Refuge,1,0,0,1,0
