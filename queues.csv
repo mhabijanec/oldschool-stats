@@ -400,3 +400,7 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-11T20:01:05Z,1797019265,dungeon,Cultists' Refuge,1,0,0,1,0
 2026-12-11T22:01:06Z,1797026466,dungeon,Cultists' Refuge,1,0,1,0,0
 2026-12-11T22:01:06Z,1797026466,dungeon,Necromancer Tomb,1,0,1,0,0
+2026-12-11T23:01:15Z,1797030075,dungeon,Ravenous Gorge (3-Person),1,0,1,0,0
+2026-12-11T23:01:15Z,1797030075,dungeon,Bathysmal Rise,1,0,1,0,0
+2026-12-11T23:01:15Z,1797030075,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,1,0,0
+2026-12-11T23:01:15Z,1797030075,dungeon,Channelworks (Dakuryon’s Rise),1,0,1,0,0
