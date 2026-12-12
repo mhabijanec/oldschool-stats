@@ -436,3 +436,4 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-12T06:01:05Z,1797055265,dungeon,Necromancer Tomb,1,0,1,0,0
 2026-12-12T07:01:08Z,1797058868,bg,Wintera Snowfield,1,0,0,1,0
 2026-12-12T07:01:08Z,1797058868,dungeon,Necromancer Tomb,1,0,1,0,0
+2026-12-12T08:01:14Z,1797062474,bg,Wintera Snowfield,6,0,1,5,0
