@@ -464,3 +464,9 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-12T20:01:04Z,1797105664,dungeon,Sabex Armory,1,0,1,0,0
 2026-12-12T20:01:04Z,1797105664,dungeon,Macellarius Catacombs,1,0,1,0,0
 2026-12-12T20:01:04Z,1797105664,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,1,0,0
+2026-12-12T21:01:04Z,1797109264,dungeon,Necromancer Tomb,1,0,0,1,0
+2026-12-12T21:01:04Z,1797109264,dungeon,Kelsaik's Nest,1,0,0,1,0
+2026-12-12T21:01:04Z,1797109264,dungeon,Ravenous Gorge (3-Person),1,0,0,1,0
+2026-12-12T21:01:04Z,1797109264,dungeon,Bathysmal Rise,1,0,0,1,0
+2026-12-12T21:01:04Z,1797109264,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,0,1,0
+2026-12-12T21:01:04Z,1797109264,dungeon,Channelworks (Dakuryon’s Rise),1,0,0,1,0
