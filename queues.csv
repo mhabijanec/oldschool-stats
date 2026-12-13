@@ -497,3 +497,16 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-13T11:01:11Z,1797159671,dungeon,Bastion of Lok,1,1,0,0,0
 2026-12-13T17:01:08Z,1797181268,bg,Wintera Snowfield,1,0,0,1,0
 2026-12-13T18:01:04Z,1797184864,dungeon,Blast from the Past,1,0,0,1,0
+2026-12-13T19:01:11Z,1797188471,dungeon,Blast from the Past,1,0,1,0,0
+2026-12-13T19:01:11Z,1797188471,dungeon,Fane Of Kaprima,1,0,1,0,0
+2026-12-13T19:01:11Z,1797188471,dungeon,Balder's Temple,1,0,1,0,0
+2026-12-13T19:01:11Z,1797188471,dungeon,Fane Of Kaprima Hard Mode,1,0,1,0,0
+2026-12-13T19:01:11Z,1797188471,dungeon,Balder's Temple Hard Mode,1,0,1,0,0
+2026-12-13T19:01:11Z,1797188471,dungeon,Manaya's Core (Hard),1,0,1,0,0
+2026-12-13T19:01:11Z,1797188471,dungeon,Wonderholme (Hard) (10-Person),1,0,1,0,0
+2026-12-13T19:01:11Z,1797188471,dungeon,Kezzel's Gorge,1,0,1,0,0
+2026-12-13T19:01:11Z,1797188471,dungeon,Wonderholme (10-Person),1,0,1,0,0
+2026-12-13T19:01:11Z,1797188471,dungeon,Shattered Fleet,1,0,1,0,0
+2026-12-13T19:01:11Z,1797188471,dungeon,Channelworks,1,0,1,0,0
+2026-12-13T19:01:11Z,1797188471,dungeon,Sabex Armory,1,0,1,0,0
+2026-12-13T19:01:11Z,1797188471,dungeon,Macellarius Catacombs,1,0,1,0,0
