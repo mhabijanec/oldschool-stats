@@ -489,3 +489,5 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-13T03:01:11Z,1797130871,dungeon,Necromancer Tomb,1,0,1,0,0
 2026-12-13T06:01:12Z,1797141672,bg,Wintera Snowfield,8,0,1,7,0
 2026-12-13T07:01:11Z,1797145271,bg,Wintera Snowfield,1,0,0,1,0
+2026-12-13T08:01:11Z,1797148871,dungeon,Golden Labyrinth,1,0,1,0,0
+2026-12-13T08:01:11Z,1797148871,dungeon,Akasha's Hideout,1,0,1,0,0
