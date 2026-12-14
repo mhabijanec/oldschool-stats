@@ -520,3 +520,4 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-13T20:01:02Z,1797192062,dungeon,Akerons Inferno,1,0,1,0,0
 2026-12-13T20:01:02Z,1797192062,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,1,0,0
 2026-12-13T20:01:02Z,1797192062,dungeon,Channelworks (Dakuryon’s Rise),1,0,1,0,0
+2026-12-14T02:01:03Z,1797213663,dungeon,Timescape (Hard),1,0,0,1,0
