@@ -537,3 +537,7 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-15T06:01:14Z,1797314474,dungeon,Golden Labyrinth,1,0,1,0,0
 2026-12-15T06:01:14Z,1797314474,dungeon,Akasha's Hideout,1,0,1,0,0
 2026-12-15T06:01:14Z,1797314474,dungeon,Saleron's Sky Garden,1,0,1,0,0
+2026-12-15T07:01:12Z,1797318072,dungeon,Blast from the Past,1,1,0,0,0
+2026-12-15T07:01:12Z,1797318072,dungeon,Golden Labyrinth,1,0,1,0,0
+2026-12-15T07:01:12Z,1797318072,dungeon,Akasha's Hideout,1,0,1,0,0
+2026-12-15T07:01:12Z,1797318072,dungeon,Saleron's Sky Garden,1,0,1,0,0
