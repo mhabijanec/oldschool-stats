@@ -542,3 +542,7 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-15T07:01:12Z,1797318072,dungeon,Akasha's Hideout,1,0,1,0,0
 2026-12-15T07:01:12Z,1797318072,dungeon,Saleron's Sky Garden,1,0,1,0,0
 2026-12-15T08:01:12Z,1797321672,dungeon,Blast from the Past,1,1,0,0,0
+2026-12-15T10:01:06Z,1797328866,dungeon,Ravenous Gorge (3-Person),1,0,0,1,0
+2026-12-15T10:01:06Z,1797328866,dungeon,Bathysmal Rise,1,0,0,1,0
+2026-12-15T10:01:06Z,1797328866,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,0,1,0
+2026-12-15T10:01:06Z,1797328866,dungeon,Channelworks (Dakuryon’s Rise),1,0,0,1,0
