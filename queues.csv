@@ -530,3 +530,7 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-14T15:01:11Z,1797260471,dungeon,Golden Labyrinth,1,0,0,1,0
 2026-12-14T15:01:11Z,1797260471,dungeon,Akasha's Hideout,1,0,0,1,0
 2026-12-14T20:01:06Z,1797278466,dungeon,Bastion of Lok,1,0,0,1,0
+2026-12-15T04:01:02Z,1797307262,dungeon,Ravenous Gorge (3-Person),1,0,1,0,0
+2026-12-15T04:01:02Z,1797307262,dungeon,Bathysmal Rise,1,0,1,0,0
+2026-12-15T04:01:02Z,1797307262,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,1,0,0
+2026-12-15T04:01:02Z,1797307262,dungeon,Channelworks (Dakuryon’s Rise),1,0,1,0,0
