@@ -602,3 +602,19 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-16T07:29:31Z,1797406171,dungeon,Macellarius Catacombs,1,0,0,1,0
 2026-12-16T07:29:31Z,1797406171,dungeon,Shattered Fleet (Dakuryon’s Rise),1,0,0,1,0
 2026-12-16T07:29:31Z,1797406171,dungeon,Channelworks (Dakuryon’s Rise),1,0,0,1,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Blast from the Past,1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Kelsaik's Nest,1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Kelsaik's Nest (Hard),1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Fane Of Kaprima,1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Balder's Temple,1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Argon Corpus,1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Fane Of Kaprima Hard Mode,1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Balder's Temple Hard Mode,1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Argon Corpus (Hard),1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Manaya's Core,1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Manaya's Core (Hard),1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Wonderholme (Hard) (10-Person),1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Kezzel's Gorge,1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Wonderholme (10-Person),1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Shattered Fleet,1,0,1,0,0
+2026-12-16T08:01:10Z,1797408070,dungeon,Channelworks,1,0,1,0,0
