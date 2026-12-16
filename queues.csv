@@ -658,3 +658,5 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-16T18:01:06Z,1797444066,bg,Wintera Snowfield,3,0,0,3,0
 2026-12-16T18:16:49Z,1797445009,bg,Wintera Snowfield,1,0,0,1,0
 2026-12-16T19:01:16Z,1797447676,bg,Wintera Snowfield,1,0,0,1,0
+2026-12-16T20:01:05Z,1797451265,dungeon,Kezzel's Gorge,1,0,1,0,0
+2026-12-16T20:01:05Z,1797451265,dungeon,Channelworks,1,0,1,0,0
