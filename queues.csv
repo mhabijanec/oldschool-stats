@@ -663,3 +663,6 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-16T22:01:09Z,1797458469,dungeon,Blast from the Past,1,1,0,0,0
 2026-12-17T00:19:38Z,1797466778,dungeon,Ravenous Gorge (3-Person),2,0,1,1,0
 2026-12-17T01:01:17Z,1797469277,dungeon,Sinestral Manor,1,0,0,1,0
+2026-12-17T06:01:13Z,1797487273,dungeon,Kezzel's Gorge,1,0,1,0,0
+2026-12-17T06:01:13Z,1797487273,dungeon,Shattered Fleet,1,0,1,0,0
+2026-12-17T06:01:13Z,1797487273,dungeon,Channelworks,1,0,1,0,0
