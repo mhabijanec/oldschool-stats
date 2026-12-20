@@ -709,3 +709,5 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-19T23:01:20Z,1797721280,dungeon,Necromancer Tomb,1,0,0,1,0
 2026-12-19T23:14:52Z,1797722092,dungeon,Bastion of Lok,1,1,0,0,0
 2026-12-20T00:01:19Z,1797724879,dungeon,Necromancer Tomb,1,0,0,1,0
+2026-12-20T01:58:17Z,1797731897,dungeon,Golden Labyrinth,1,0,0,1,0
+2026-12-20T01:58:17Z,1797731897,dungeon,Akasha's Hideout,1,0,0,1,0
