@@ -726,3 +726,5 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-20T21:01:12Z,1797800472,dungeon,Channelworks,1,0,1,0,0
 2026-12-20T21:01:12Z,1797800472,dungeon,Channelworks (Dakuryon’s Rise),1,0,0,1,0
 2026-12-20T21:21:59Z,1797801719,dungeon,Bastion of Lok,1,0,0,1,0
+2026-12-20T23:01:15Z,1797807675,bg,Kumasylum,1,0,0,1,0
+2026-12-20T23:01:15Z,1797807675,bg,Wintera Snowfield,4,0,0,4,0
