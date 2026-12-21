@@ -732,3 +732,5 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-21T00:32:24Z,1797813144,dungeon,Golden Labyrinth,1,0,0,1,0
 2026-12-21T00:32:24Z,1797813144,dungeon,Akasha's Hideout,1,0,0,1,0
 2026-12-21T00:32:24Z,1797813144,dungeon,Saleron's Sky Garden,1,0,0,1,0
+2026-12-21T01:01:13Z,1797814873,bg,Wintera Snowfield,1,0,0,1,0
+2026-12-21T01:01:13Z,1797814873,dungeon,Bastion of Lok,1,1,0,0,0
