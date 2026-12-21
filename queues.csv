@@ -741,3 +741,8 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-21T15:01:22Z,1797865282,bg,Wintera Snowfield,1,0,0,1,0
 2026-12-21T21:01:18Z,1797886878,bg,Wintera Snowfield,1,0,0,1,0
 2026-12-21T22:01:24Z,1797890484,dungeon,Channelworks,1,0,0,1,0
+2026-12-21T22:41:13Z,1797892873,bg,Wintera Snowfield,5,0,0,5,0
+2026-12-21T22:41:13Z,1797892873,dungeon,Saleron's Sky Garden,1,0,0,1,0
+2026-12-21T22:41:13Z,1797892873,dungeon,Labyrinth of Terror,1,0,0,1,0
+2026-12-21T22:41:13Z,1797892873,dungeon,Ebon Tower,1,0,0,1,0
+2026-12-21T22:41:13Z,1797892873,dungeon,Channelworks,1,0,0,1,0
