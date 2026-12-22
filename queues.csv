@@ -773,3 +773,5 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-22T12:01:21Z,1797940881,dungeon,Channelworks,1,0,0,1,0
 2026-12-22T13:01:38Z,1797944498,dungeon,Channelworks,1,0,0,1,0
 2026-12-22T14:01:17Z,1797948077,dungeon,Channelworks,1,0,0,1,0
+2026-12-22T15:01:21Z,1797951681,dungeon,Bathysmal Rise,1,0,0,1,0
+2026-12-22T15:01:21Z,1797951681,dungeon,Channelworks,1,0,0,1,0
