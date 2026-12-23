@@ -793,3 +793,7 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-23T00:01:19Z,1797984079,dungeon,Kelsaik's Nest,1,0,0,1,0
 2026-12-23T00:01:19Z,1797984079,dungeon,Channelworks,1,0,0,1,0
 2026-12-23T01:01:17Z,1797987677,dungeon,Channelworks,1,0,0,1,0
+2026-12-23T02:01:34Z,1797991294,dungeon,Ravenous Gorge (3-Person),1,0,0,1,0
+2026-12-23T02:01:34Z,1797991294,dungeon,Bathysmal Rise,1,0,0,1,0
+2026-12-23T02:01:34Z,1797991294,dungeon,Channelworks,1,0,0,1,0
+2026-12-23T02:01:34Z,1797991294,dungeon,Channelworks (Dakuryon’s Rise),1,0,0,1,0
