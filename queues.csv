@@ -858,3 +858,6 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-24T17:01:23Z,1798131683,dungeon,Channelworks,1,0,0,1,0
 2026-12-24T18:01:35Z,1798135295,dungeon,Channelworks,1,0,0,1,0
 2026-12-24T19:01:18Z,1798138878,dungeon,Channelworks,1,0,0,1,0
+2026-12-24T20:01:19Z,1798142479,dungeon,Cultists' Refuge,1,0,1,0,0
+2026-12-24T20:01:19Z,1798142479,dungeon,Necromancer Tomb,1,0,1,0,0
+2026-12-24T20:01:19Z,1798142479,dungeon,Channelworks,1,0,0,1,0
