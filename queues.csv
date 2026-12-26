@@ -1134,3 +1134,5 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-26T08:01:16Z,1798272076,dungeon,Channelworks,1,0,0,1,0
 2026-12-26T09:01:33Z,1798275693,dungeon,Channelworks,1,0,0,1,0
 2026-12-26T10:01:15Z,1798279275,dungeon,Channelworks,1,0,0,1,0
+2026-12-26T11:01:19Z,1798282879,bg,Champions' Skyring (Solo),3,0,0,3,0
+2026-12-26T11:01:19Z,1798282879,dungeon,Channelworks,1,0,0,1,0
