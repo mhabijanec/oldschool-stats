@@ -1191,3 +1191,6 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-28T00:01:22Z,1798416082,dungeon,Channelworks,1,0,0,1,0
 2026-12-28T01:01:39Z,1798419699,dungeon,Channelworks,1,0,0,1,0
 2026-12-28T02:01:16Z,1798423276,dungeon,Channelworks,1,0,0,1,0
+2026-12-28T02:31:41Z,1798425101,dungeon,Ravenous Gorge (3-Person),1,0,1,0,0
+2026-12-28T02:31:41Z,1798425101,dungeon,Channelworks,1,0,0,1,0
+2026-12-28T02:31:41Z,1798425101,dungeon,Channelworks (Dakuryon’s Rise),1,0,1,0,0
