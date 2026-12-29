@@ -1264,3 +1264,5 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-29T18:58:22Z,1798570702,dungeon,Channelworks,1,0,0,1,0
 2026-12-29T19:01:19Z,1798570879,dungeon,Channelworks,1,0,0,1,0
 2026-12-29T20:01:20Z,1798574480,dungeon,Channelworks,3,1,1,1,0
+2026-12-29T21:01:31Z,1798578091,dungeon,Sinestral Manor,1,0,0,1,0
+2026-12-29T21:01:31Z,1798578091,dungeon,Channelworks,1,0,0,1,0
