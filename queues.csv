@@ -1294,3 +1294,6 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2026-12-30T20:01:19Z,1798660879,bg,Corsairs' Stronghold,1,0,0,1,0
 2026-12-30T20:01:19Z,1798660879,dungeon,Saravash's Ascent,1,1,0,0,0
 2026-12-30T20:01:19Z,1798660879,dungeon,Channelworks,1,0,0,1,0
+2026-12-30T20:55:54Z,1798664154,bg,Corsairs' Stronghold,1,0,0,1,0
+2026-12-30T20:55:54Z,1798664154,dungeon,Saravash's Ascent,1,1,0,0,0
+2026-12-30T20:55:54Z,1798664154,dungeon,Channelworks,1,0,0,1,0
