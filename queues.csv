@@ -1383,3 +1383,4 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2027-01-01T17:01:16Z,1798822876,dungeon,Wonderholme (10-Person),2,1,0,1,0
 2027-01-01T17:01:16Z,1798822876,dungeon,Shattered Fleet,2,1,0,1,0
 2027-01-01T17:01:16Z,1798822876,dungeon,Channelworks,3,1,0,2,0
+2027-01-01T18:01:19Z,1798826479,dungeon,Channelworks,1,0,0,1,0
