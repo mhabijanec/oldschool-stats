@@ -1367,3 +1367,19 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2027-01-01T14:01:14Z,1798812074,dungeon,Channelworks,1,0,0,1,0
 2027-01-01T15:01:23Z,1798815683,dungeon,Channelworks,1,0,0,1,0
 2027-01-01T16:01:17Z,1798819277,dungeon,Channelworks,1,0,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Blast from the Past,2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Kelsaik's Nest,2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Kelsaik's Nest (Hard),2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Fane Of Kaprima,2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Balder's Temple,2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Argon Corpus,2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Fane Of Kaprima Hard Mode,2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Balder's Temple Hard Mode,2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Argon Corpus (Hard),2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Manaya's Core,2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Manaya's Core (Hard),2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Wonderholme (Hard) (10-Person),2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Kezzel's Gorge,2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Wonderholme (10-Person),2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Shattered Fleet,2,1,0,1,0
+2027-01-01T17:01:16Z,1798822876,dungeon,Channelworks,3,1,0,2,0
