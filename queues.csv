@@ -1392,3 +1392,4 @@ collected_at,epoch,queue_type,name,queued,tank,healer,dps,unknown
 2027-01-01T22:01:11Z,1798840871,dungeon,Sabex Armory,1,0,0,1,0
 2027-01-01T23:01:21Z,1798844481,bg,Fraywind Canyon,1,0,0,1,0
 2027-01-01T23:01:21Z,1798844481,dungeon,Channelworks,1,0,0,1,0
+2027-01-01T23:53:37Z,1798847617,dungeon,Channelworks,1,0,0,1,0
